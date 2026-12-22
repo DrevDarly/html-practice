@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Table Booking - Davy Café</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve a table at Davy Café in Kigali.">
+  </head>
+  <body>
+    <header>
+      <h1>Book a table</h1>
+    </header>
+    <main>
+      <form method="get" action="">
+        <fieldset>
+          <legend>Your details</legend>
+          <label for="full-name">Full name:</label>
+          <input id="full-name" name="full-name" type="text" minlength="3" maxlength="50" placeholder="Victor Blade" required aria-describedby="hint">
+          <p id="hint">Your name should start with a capital letter.</p>
+          <label for="email">Email:</label>
+          <input id="email" name="email" type="email" placeholder="email@gmail.com" required>
+        </fieldset>
+        <fieldset>
+          <legend>Your booking</legend>
+          <label for="nbr-guest">Number of guests:</label>
+          <input id="nbr-guest" name="nbr-guest" type="number" min="1" max="4" required>
+          <label for="indoor-table">Indoor table</label>
+          <input id="indoor-table" name="table-position" type="radio" value="indoor-table" required>
+          <label for="outdoor-table">Outdoor table</label>
+          <input id="outdoor-table" name="table-position" type="radio" value="outdoor-table" required>
+        </fieldset>
+        <fieldset>
+          <legend>Extras</legend>
+          <label for="brth-cake">Birthday cake</label>
+          <input id="brth-cake" type="checkbox" name="brth-cake" value="birthday-cake">
+          <label for="window-seat">Window seat</label>
+          <input id="window-seat" type="checkbox" name="window-seat" value="window-seat">
+          <label for="high-chair">High Chair</label>
+          <input id="high-chair" type="checkbox" name="high-chair" value="high-chair">
+        </fieldset>
+        <label>
+          Location:
+          <input id="cafe-location" name="cafe-location" type="text" value="Kigali 105 St 18 Avenue" readonly>
+        </label>
+        <label>
+          Booking code:
+          <input id="booking-code" name="booking-code" type="text" placeholder="Booking code" disabled>
+        </label>
+        <button type="submit" id="submit-btn">Submit</button>
+        <button type="reset" id="reset-btn">Reset</button>
+      </form>
+    </main>
+    <footer>
+      <p>&copy; Davy &mdash; 2026</p>
+    </footer>
+  </body>
+</html>
