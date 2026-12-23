@@ -9,6 +9,11 @@
   <body>
     <header>
       <h1>Book a table</h1>
+      <nav>
+        <ul>
+          <li><a href="../ex02-multipage/index.html">Home</a></li>
+        </ul>
+      </nav>
     </header>
     <main>
       <form method="get" action="">
@@ -24,6 +29,9 @@
           <legend>Your booking</legend>
           <label for="nbr-guest">Number of guests:</label>
           <input id="nbr-guest" name="nbr-guest" type="number" min="1" max="4" required>
+        </fieldset>
+        <fieldset>
+          <legend>Table position</legend>
           <label for="indoor-table">Indoor table</label>
           <input id="indoor-table" name="table-position" type="radio" value="indoor-table" required>
           <label for="outdoor-table">Outdoor table</label>
